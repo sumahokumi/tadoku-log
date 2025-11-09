@@ -1,0 +1,40 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fefbf6;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  background-color: #a4d4ff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+input, button {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+button {
+  background-color: #ffb6c1;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #ffa0b0;
+}
+#bookList {
+  margin-top: 10px;
+}
+.book-card {
+  background-color: #ffe4e1;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 10px;
+}
